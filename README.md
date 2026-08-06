@@ -1,0 +1,3 @@
+## Project Overview
+
+SecureBank API is a Python-based backend banking application developed as part of a 14-week learning roadmap. The project begins with a console-based banking system and gradually evolves into a production-ready REST API using FastAPI. Throughout the development process, it incorporates core backend concepts such as layered architecture, JSON and database persistence, request validation, authentication, JWT-based security, role-based authorization, automated testing, API documentation, and Docker deployment. The project is designed to demonstrate best practices in Python backend development while building a secure, scalable, and maintainable banking application.
